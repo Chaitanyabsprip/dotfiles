@@ -73,7 +73,7 @@ hl.config({
 
         shadow = {
             enabled      = false, -- Gaming optimization
-            offset       = "2 2",
+            offset       = { 2, 2 },
             range        = 4,
             render_power = 2,
             color        = "rgba(00000066)",
